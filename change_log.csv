@@ -1,0 +1,7 @@
+Issue,Before,Action,After
+Missing Age,177,Filled with median age,0
+Missing Embarked,2,Filled with mode 'S',0
+Missing Cabin,687,Filled with 'Unknown' to preserve the column,0
+Duplicate rows,0,Removed exact duplicate rows,0
+Text formatting,Checked,Trimmed whitespace and standardized Sex/Embarked casing,Standardized
+Data types,Checked,Converted numeric fields explicitly,Validated

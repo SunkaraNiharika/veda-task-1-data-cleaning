@@ -1,0 +1,13 @@
+{
+  "rows_before": 891,
+  "rows_after": 891,
+  "columns_before": 12,
+  "columns_after": 12,
+  "missing_cells_before": 866,
+  "missing_cells_after": 0,
+  "duplicate_rows_before": 0,
+  "duplicate_rows_after": 0,
+  "age_median_used": 28.0,
+  "embarked_mode_used": "S",
+  "data_source": "datasciencedojo/datasets Titanic CSV"
+}
